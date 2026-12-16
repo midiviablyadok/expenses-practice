@@ -13,7 +13,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-# Папка для базы данных (её можно вынести в volume)
 RUN mkdir -p /data
 
 EXPOSE 8000

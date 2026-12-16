@@ -14,7 +14,6 @@ import jwt
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.dirname(BASE_DIR)
 
-# Настройки из переменных окружения (с дефолтами для локального запуска)
 DB_PATH = os.environ.get("DB_PATH", os.path.join(BASE_DIR, "expenses.db"))
 SECRET_KEY = os.environ.get("SECRET_KEY", "dev-secret-change-me")
 ALGORITHM = "HS256"
