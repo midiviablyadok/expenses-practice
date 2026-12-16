@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вход — Мои расходы</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="img/logo.svg" alt="Логотип сайта «Мои расходы»">
+    </a>
+    <nav class="site-nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог трат</a></li>
+        <li><a href="add.html">Добавить и сводка</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <div id="auth-bar"></div>
+  </header>
+
+  <main>
+    <h1>Вход в аккаунт</h1>
+    <form class="stack-form" id="login-form" novalidate>
+      <div class="field">
+        <label for="login-username">Имя пользователя</label>
+        <input id="login-username" type="text" placeholder="test">
+      </div>
+      <div class="field">
+        <label for="login-password">Пароль</label>
+        <input id="login-password" type="password" placeholder="test1234">
+      </div>
+      <button type="submit">Войти</button>
+      <p id="login-result" class="success-message"></p>
+    </form>
+    <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 «Мои расходы»</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

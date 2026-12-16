@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация — Мои расходы</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="img/logo.svg" alt="Логотип сайта «Мои расходы»">
+    </a>
+    <nav class="site-nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог трат</a></li>
+        <li><a href="add.html">Добавить и сводка</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <div id="auth-bar"></div>
+  </header>
+
+  <main>
+    <h1>Регистрация</h1>
+    <form class="stack-form" id="register-form" novalidate>
+      <div class="field">
+        <label for="reg-username">Имя пользователя</label>
+        <input id="reg-username" type="text" placeholder="ivan">
+      </div>
+      <div class="field">
+        <label for="reg-email">Email</label>
+        <input id="reg-email" type="email" placeholder="ivan@mail.ru">
+      </div>
+      <div class="field">
+        <label for="reg-password">Пароль</label>
+        <input id="reg-password" type="password" placeholder="минимум 6 символов">
+      </div>
+      <button type="submit">Зарегистрироваться</button>
+      <p id="register-result" class="success-message"></p>
+    </form>
+    <p>Уже есть аккаунт? <a href="login.html">Войти</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 «Мои расходы»</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

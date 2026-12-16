@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог трат — Мои расходы</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="img/logo.svg" alt="Логотип сайта «Мои расходы»">
+    </a>
+    <nav class="site-nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html" aria-current="page">Каталог трат</a></li>
+        <li><a href="add.html">Добавить и сводка</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <div id="auth-bar"></div>
+  </header>
+
+  <main>
+    <h1>Каталог трат</h1>
+
+    <section class="panel">
+      <h2>Фильтр и сортировка</h2>
+      <form class="filter-form" id="filter-form">
+        <div class="field">
+          <label for="filter-category">Категория</label>
+          <select id="filter-category" name="category">
+            <option value="">Все категории</option>
+            <option value="food">Продукты</option>
+            <option value="transport">Транспорт</option>
+            <option value="cafe">Кафе</option>
+            <option value="health">Здоровье</option>
+            <option value="fun">Развлечения</option>
+            <option value="subs">Подписки</option>
+            <option value="edu">Образование</option>
+            <option value="home">Для дома</option>
+            <option value="sport">Спорт</option>
+            <option value="clothes">Одежда</option>
+            <option value="gifts">Подарки</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="filter-sort">Сортировка</label>
+          <select id="filter-sort" name="sort">
+            <option value="date_desc">Сначала новые</option>
+            <option value="sum_desc">Сначала дорогие</option>
+            <option value="sum_asc">Сначала дешёвые</option>
+          </select>
+        </div>
+
+        <button type="submit">Применить</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Все записи</h2>
+      <div class="cards" id="catalog-cards">
+        <p>Загрузка…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 «Мои расходы»</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

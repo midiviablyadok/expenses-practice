@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DB_PATH: /data/expenses.db
+      SECRET_KEY: change-me-in-production
+      PORT: 8000
+    volumes:
+      - expenses_data:/data
+
+volumes:
+  expenses_data:

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Добавить трату и сводка — Мои расходы</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="img/logo.svg" alt="Логотип сайта «Мои расходы»">
+    </a>
+    <nav class="site-nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог трат</a></li>
+        <li><a href="add.html" aria-current="page">Добавить и сводка</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+        <div id="auth-bar"></div>
+  </header>
+
+  <main>
+    <h1>Добавление записи и сводка</h1>
+
+    <section class="panel">
+      <h2>Новая запись</h2>
+      <form class="stack-form" id="expense-form" novalidate>
+        <div class="field">
+          <label for="expense-title">Название траты</label>
+          <input id="expense-title" name="title" type="text" placeholder="Например, продукты на неделю">
+        </div>
+
+        <div class="field">
+          <label for="expense-sum">Сумма, ₽</label>
+          <input id="expense-sum" name="sum" type="number" placeholder="1240">
+        </div>
+
+        <div class="field">
+          <label for="expense-category">Категория</label>
+          <select id="expense-category" name="category">
+            <option value="food">Продукты</option>
+            <option value="transport">Транспорт</option>
+            <option value="cafe">Кафе</option>
+            <option value="health">Здоровье</option>
+            <option value="fun">Развлечения</option>
+            <option value="subs">Подписки</option>
+            <option value="edu">Образование</option>
+            <option value="home">Для дома</option>
+            <option value="sport">Спорт</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="expense-date">Дата</label>
+          <input id="expense-date" name="date" type="date">
+        </div>
+
+        <div class="field">
+          <label for="expense-comment">Комментарий</label>
+          <textarea id="expense-comment" name="comment" rows="3" placeholder="Необязательно"></textarea>
+        </div>
+
+        <button type="submit">Сохранить</button>
+        <p id="expense-result" class="success-message"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Список последних записей</h2>
+      <table class="summary-table" id="last-expenses-table">
+        <thead>
+          <tr>
+            <th>Дата</th>
+            <th>Название</th>
+            <th>Категория</th>
+            <th>Сумма</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>15.03.2025</td>
+            <td>Продукты на неделю</td>
+            <td>Продукты</td>
+            <td>1 240 ₽</td>
+          </tr>
+          <tr>
+            <td>14.03.2025</td>
+            <td>Проездной на месяц</td>
+            <td>Транспорт</td>
+            <td>2 500 ₽</td>
+          </tr>
+          <tr>
+            <td>14.03.2025</td>
+            <td>Кофе в кафе</td>
+            <td>Кафе</td>
+            <td>320 ₽</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h2>Итог за период</h2>
+      <table class="summary-table">
+        <tbody>
+          <tr>
+            <th>Период</th>
+            <td>март 2025</td>
+          </tr>
+          <tr>
+            <th>Всего трат</th>
+            <td id="total-sum-cell" data-sum="12929">12 929 ₽</td>
+          </tr>
+          <tr>
+            <th>Количество записей</th>
+            <td id="total-count-cell" data-count="12">12</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h2>Курсы валют (внешний источник)</h2>
+      <p>Данные загружаются с сервиса cbr-xml-daily.ru (курсы ЦБ РФ).</p>
+      <div id="currency-rates" class="currency-box">Загрузка курсов валют…</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 «Мои расходы»</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

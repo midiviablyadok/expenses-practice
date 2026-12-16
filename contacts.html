@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Мои расходы</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="img/logo.svg" alt="Логотип сайта «Мои расходы»">
+    </a>
+    <nav class="site-nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог трат</a></li>
+        <li><a href="add.html">Добавить и сводка</a></li>
+        <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+      </ul>
+    </nav>
+        <div id="auth-bar"></div>
+  </header>
+
+  <main>
+    <h1>Контакты</h1>
+
+    <section class="panel">
+      <h2>Контактная информация</h2>
+      <address>
+        <p>Адрес: г. Москва, ул. Примерная, д. 1, офис 10</p>
+        <p>Телефон: +7 (999) 000-00-00</p>
+        <p>Email: hello@my-expenses.example</p>
+        <p>Режим работы: пн–пт, 09:00–18:00</p>
+      </address>
+      <p>Слоган: «Каждая трата — под контролем».</p>
+    </section>
+
+    <section class="panel">
+      <h2>Форма обратной связи</h2>
+      <form class="stack-form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="contact-name">Имя</label>
+          <input id="contact-name" name="name" type="text" placeholder="Ваше имя">
+        </div>
+
+        <div class="field">
+          <label for="contact-email">Email</label>
+          <input id="contact-email" name="email" type="email" placeholder="name@example.com">
+        </div>
+
+        <div class="field">
+          <label for="contact-message">Сообщение</label>
+          <textarea id="contact-message" name="message" rows="4" placeholder="Текст сообщения"></textarea>
+        </div>
+
+        <button type="submit">Отправить</button>
+        <p id="contact-result" class="success-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 «Мои расходы»</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
